@@ -27,7 +27,6 @@ print(sum(maxjoltage))
      
 
    
-print(sum(maxjoltage))
 
 
 
